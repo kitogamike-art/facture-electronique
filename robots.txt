@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://VOTRE-NOM.github.io/VOTRE-DEPOT/sitemap.xml
+Sitemap: https://kitogamike-art.github.io/facture-electronique/sitemap.xml

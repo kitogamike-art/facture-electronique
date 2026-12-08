@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facture électronique 2027 : suis-je concerné ? Simulateur gratuit</title>
+<meta name="description" content="Simulateur gratuit : savez-vous si la facture électronique vous concerne ? Dates 2026-2027, e-reporting et checklist pour micro-entrepreneurs, TPE et PME.">
+<link rel="canonical" href="https://VOTRE-NOM.github.io/VOTRE-DEPOT/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Facture électronique : suis-je concerné ? Simulateur gratuit">
+<meta property="og:description" content="3 questions pour connaître vos dates d’obligation 2026-2027 et ce qu’il faut préparer.">
+<meta property="og:url" content="https://VOTRE-NOM.github.io/VOTRE-DEPOT/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Simulateur facture électronique : suis-je concerné ?","url":"https://VOTRE-NOM.github.io/VOTRE-DEPOT/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Quand la facture électronique devient-elle obligatoire ?","acceptedAnswer":{"@type":"Answer","text":"Le 1er septembre 2026, toutes les entreprises assujetties à la TVA doivent pouvoir recevoir des factures électroniques. L’émission est obligatoire le 1er septembre 2026 pour les grandes entreprises et les ETI, et le 1er septembre 2027 pour les PME, TPE et micro-entreprises."}},
+{"@type":"Question","name":"Les micro-entrepreneurs sont-ils concernés ?","acceptedAnswer":{"@type":"Answer","text":"Oui, s’ils sont assujettis à la TVA : réception depuis septembre 2026, émission à partir de septembre 2027. Les micro-entrepreneurs en franchise en base de TVA sont concernés : ils restent assujettis à la TVA, même s’ils ne la collectent pas."}},
+{"@type":"Question","name":"Un simple PDF suffit-il comme facture électronique ?","acceptedAnswer":{"@type":"Answer","text":"Non. La facture doit être émise dans un format structuré (par exemple Factur-X, UBL ou CII) et transiter par une plateforme agréée."}},
+{"@type":"Question","name":"Qu’est-ce que l’e-reporting ?","acceptedAnswer":{"@type":"Answer","text":"C’est la transmission à l’administration des données de vos ventes aux particuliers et des opérations avec l’étranger, qui ne passent pas par une facture électronique classique."}}
+]}]}
+</script>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#16202e;--mute:#566274;--line:#d5dbe3;--accent:#0b6b5c;--accent-ink:#fff;--soft:#e3f1ee;--warn:#fff4dd;--warn-ink:#6b4a00;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#10161e;--card:#18212c;--ink:#e8edf3;--mute:#9aa6b6;--line:#2b3746;--accent:#4cc3ae;--accent-ink:#06231d;--soft:#16302c;--warn:#33280f;--warn-ink:#f1d28a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:640px;margin:0 auto;padding:28px 18px 60px}
+h1{font:700 1.9rem/1.2 Georgia,serif;margin:0 0 8px}
+.lead{color:var(--mute);margin:0 0 24px}
+fieldset{border:1px solid var(--line);background:var(--card);border-radius:10px;margin:0 0 16px;padding:14px 16px 16px}
+legend{font-weight:700;padding:0 6px}
+.opts{display:grid;gap:8px;margin-top:6px}
+.opt{display:block;position:relative}
+.opt input{position:absolute;opacity:0}
+.opt span{display:block;padding:11px 14px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font:15px/1.35 system-ui,sans-serif}
+.opt small{display:block;color:var(--mute);font-size:13px}
+.opt input:checked+span{border-color:var(--accent);background:var(--soft);box-shadow:inset 3px 0 0 var(--accent)}
+.opt input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+#res{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:8px;font-family:system-ui,sans-serif}
+#res[hidden]{display:none}
+#res h2{font:700 1.3rem/1.3 Georgia,serif;margin:0 0 12px}
+.row{padding:10px 0;border-top:1px solid var(--line)}
+.row b{display:block}
+.row span{color:var(--mute);font-size:15px}
+.count{font:700 2rem/1.1 Georgia,serif;color:var(--accent)}
+h3{font:700 1rem/1.3 system-ui,sans-serif;margin:18px 0 6px}
+ul{margin:0;padding-left:20px;font-size:15px}
+li{margin:5px 0}
+.note{background:var(--warn);color:var(--warn-ink);border-radius:8px;padding:10px 12px;font-size:14px;margin-top:14px}
+footer{margin-top:28px;color:var(--mute);font:13px/1.5 system-ui,sans-serif}
+a{color:var(--accent)}
+.info{margin-top:36px;font-size:16px}
+.info h2{font:700 1.3rem/1.3 Georgia,serif;margin:28px 0 10px}
+.info p{margin:0 0 12px}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font:600 16px/1.4 system-ui,sans-serif}
+details p{margin:8px 0 0;font-size:15px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font:14px/1.4 system-ui,sans-serif;margin:8px 0 16px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<h1>Facture électronique : suis-je concerné ?</h1>
+<p class="lead">Répondez à 3 questions pour connaître vos dates d’obligation et ce qu’il faut préparer.</p>
+
+<fieldset><legend>Quelle est votre structure ?</legend><div class="opts">
+<label class="opt"><input type="radio" name="size" value="ge"><span>Grande entreprise ou ETI<small>250 salariés ou plus</small></span></label>
+<label class="opt"><input type="radio" name="size" value="pme"><span>PME<small>de 50 à 249 salariés</small></span></label>
+<label class="opt"><input type="radio" name="size" value="tpe"><span>TPE<small>moins de 50 salariés</small></span></label>
+<label class="opt"><input type="radio" name="size" value="micro"><span>Micro-entrepreneur ou indépendant</span></label>
+</div></fieldset>
+
+<fieldset><legend>Quel est votre statut TVA ?</legend><div class="opts">
+<label class="opt"><input type="radio" name="tva" value="red"><span>Redevable de la TVA</span></label>
+<label class="opt"><input type="radio" name="tva" value="fra"><span>En franchise en base de TVA<small>« TVA non applicable »</small></span></label>
+<label class="opt"><input type="radio" name="tva" value="non"><span>Non assujetti à la TVA</span></label>
+</div></fieldset>
+
+<fieldset><legend>À qui facturez-vous ?</legend><div class="opts">
+<label class="opt"><input type="radio" name="cli" value="b2b"><span>Surtout des entreprises en France</span></label>
+<label class="opt"><input type="radio" name="cli" value="b2c"><span>Surtout des particuliers</span></label>
+<label class="opt"><input type="radio" name="cli" value="mix"><span>Les deux</span></label>
+<label class="opt"><input type="radio" name="cli" value="etr"><span>Surtout des clients à l’étranger</span></label>
+</div></fieldset>
+
+<section id="res" aria-live="polite" hidden></section>
+
+<section class="info">
+<h2>Calendrier de la facture électronique 2026-2027</h2>
+<p>La réforme s’applique en deux temps. Dès le 1er septembre 2026, toutes les entreprises assujetties à la TVA doivent pouvoir <strong>recevoir</strong> des factures électroniques. L’obligation d’<strong>émettre</strong> dépend de la taille de l’entreprise.</p>
+<table>
+<tr><th>Structure</th><th>Réception</th><th>Émission</th></tr>
+<tr><td>Grandes entreprises et ETI</td><td>1er sept. 2026</td><td>1er sept. 2026</td></tr>
+<tr><td>PME</td><td>1er sept. 2026</td><td>1er sept. 2027</td></tr>
+<tr><td>TPE et micro-entreprises</td><td>1er sept. 2026</td><td>1er sept. 2027</td></tr>
+</table>
+<h2>Questions fréquentes</h2>
+<details><summary>Quand la facture électronique devient-elle obligatoire ?</summary><p>Le 1er septembre 2026, toutes les entreprises assujetties à la TVA doivent pouvoir recevoir des factures électroniques. L’émission est obligatoire le 1er septembre 2026 pour les grandes entreprises et les ETI, et le 1er septembre 2027 pour les PME, TPE et micro-entreprises.</p></details>
+<details><summary>Les micro-entrepreneurs sont-ils concernés ?</summary><p>Oui, s’ils sont assujettis à la TVA : réception depuis septembre 2026, émission à partir de septembre 2027. Les micro-entrepreneurs en franchise en base de TVA sont concernés : ils restent assujettis à la TVA, même s’ils ne la collectent pas.</p></details>
+<details><summary>Un simple PDF suffit-il comme facture électronique ?</summary><p>Non. La facture doit être émise dans un format structuré (par exemple Factur-X, UBL ou CII) et transiter par une plateforme agréée.</p></details>
+<details><summary>Qu’est-ce que l’e-reporting ?</summary><p>C’est la transmission à l’administration des données de vos ventes aux particuliers et des opérations avec l’étranger, qui ne passent pas par une facture électronique classique.</p></details>
+<p><a href="micro-entrepreneur.html">Micro-entrepreneur : ce qui change en détail</a></p>
+<p style="margin-top:20px;font-size:14px;color:var(--mute)">Dernière vérification : <time datetime="2026-12-08">8 décembre 2026</time>.</p>
+</section>
+
+<footer>Résultat indicatif, basé sur le calendrier officiel en vigueur à la date de dernière vérification (décembre 2026). Les dates ont déjà été reportées par le passé : vérifiez sur <a href="https://www.impots.gouv.fr/professionnel/facturation-electronique" rel="noopener">impots.gouv.fr</a>. Cet outil ne remplace pas l’avis d’un expert-comptable.</footer>
+</main>
+
+<script>
+(function(){
+  var RECEPTION = new Date(2026,8,1);
+  var D26 = new Date(2026,8,1), D27 = new Date(2027,8,1);
+  var fmt = function(d){return d.toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});};
+  var res = document.getElementById("res");
+
+  function val(n){var e=document.querySelector("input[name="+n+"]:checked");return e?e.value:null;}
+  function days(d){var t=new Date();t.setHours(0,0,0,0);return Math.ceil((d-t)/86400000);}
+  function when(d){
+    var n=days(d);
+    return n<=0 ? "Déjà en vigueur depuis le "+fmt(d) : fmt(d)+" (dans "+n+" jour"+(n>1?"s":"")+")";
+  }
+
+  function render(){
+    var s=val("size"), t=val("tva"), c=val("cli");
+    if(!s||!t||!c){res.hidden=true;return;}
+    res.hidden=false;
+    var h="";
+
+    if(t==="non"){
+      res.innerHTML="<h2>Probablement non concerné</h2><p>La réforme vise les entreprises assujetties à la TVA. Si vous n’êtes pas assujetti, vous n’avez a priori pas d’obligation, mais vérifiez votre situation auprès de votre service des impôts ou de votre comptable.</p>";
+      return;
+    }
+
+    var emis = (s==="ge") ? D26 : D27;
+    var n = days(emis);
+    h += "<h2>Oui, vous êtes concerné</h2>";
+    h += "<div class='row'><b>Recevoir des factures électroniques</b><span>"+when(RECEPTION)+"</span></div>";
+
+    var flux = [];
+    if(c==="b2b"||c==="mix") flux.push("facturation électronique (ventes à des entreprises en France)");
+    if(c==="b2c"||c==="mix"||c==="etr") flux.push("transmission des données de vente (e-reporting : particuliers et clients étrangers)");
+    h += "<div class='row'><b>Émettre / déclarer vos ventes</b><span>"+when(emis)+"</span>";
+    h += "<div style='margin-top:6px;font-size:15px'>Vous êtes concerné par : "+flux.join(" et ")+".</div></div>";
+
+    if(n>0){
+      h += "<div class='row'><b>Temps restant avant l’émission</b><div class='count'>"+n+" jours</div></div>";
+    }
+
+    h += "<h3>À préparer</h3><ul>";
+    h += "<li>Choisir une plateforme agréée (PA) pour émettre et recevoir vos factures.</li>";
+    h += "<li>Mettre à jour vos modèles de facture avec les nouvelles mentions obligatoires.</li>";
+    h += "<li>Vérifier que votre logiciel produit un format conforme : un simple PDF ne suffit pas.</li>";
+    if(c==="b2c"||c==="mix"||c==="etr") h += "<li>Prévoir la transmission régulière de vos ventes aux particuliers et à l’étranger.</li>";
+    h += "<li>Demander à vos clients et fournisseurs la plateforme qu’ils utilisent.</li></ul>";
+
+    if(t==="fra") h += "<div class='note'>Franchise en base de TVA : vous êtes bien concerné, car vous restez assujetti à la TVA même si vous ne la collectez pas.</div>";
+    if(s==="pme"||s==="tpe"||s==="ge") h += "<div class='note'>La taille de l’entreprise dépend aussi du chiffre d’affaires et du bilan, pas seulement de l’effectif.</div>";
+
+    res.innerHTML=h;
+  }
+
+  var inputs=document.querySelectorAll("input[type=radio]");
+  for(var i=0;i<inputs.length;i++) inputs[i].addEventListener("change",render);
+})();
+</script>
+</body>
+</html>
